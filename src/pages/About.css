@@ -1,0 +1,145 @@
+.about-page {
+    padding: 50px;
+    background: #f8fafc;
+}
+
+
+/* Hero */
+
+.about-hero {
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.about-hero h1 {
+    font-size:40px;
+    color:#1e3a8a;
+}
+
+.about-hero p {
+    font-size:18px;
+    color:#64748b;
+}
+
+
+
+/* Content */
+
+.about-content {
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+
+.about-card {
+
+    background:white;
+    width:400px;
+    padding:30px;
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+.about-card h2 {
+    color:#2563eb;
+}
+
+
+.about-card p {
+    color:#475569;
+    line-height:1.6;
+}
+
+
+
+/* Features */
+
+.features {
+
+    margin-top:50px;
+    text-align:center;
+
+}
+
+
+.feature-grid {
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    margin-top:30px;
+
+}
+
+
+.feature-box {
+
+    background:white;
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+}
+
+
+.feature-box h3 {
+    color:#1e3a8a;
+}
+
+
+
+/* Stats */
+
+.stats {
+
+    margin-top:50px;
+
+    display:flex;
+    justify-content:center;
+    gap:60px;
+
+    text-align:center;
+
+}
+
+
+.stats h2 {
+
+    color:#2563eb;
+    font-size:35px;
+
+}
+
+
+.stats p {
+
+    color:#64748b;
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.feature-grid{
+    grid-template-columns:1fr;
+}
+
+.about-page{
+    padding:20px;
+}
+
+.stats{
+    flex-direction:column;
+}
+
+}
